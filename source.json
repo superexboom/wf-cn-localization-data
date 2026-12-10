@@ -2,37 +2,37 @@
   "schema_version": 1,
   "source": "warframe-cn-content",
   "base_url": "https://content-zhpt.wf.qq.com",
-  "updated_at": "2026-11-05T19:57:23Z",
+  "updated_at": "2026-12-10T03:01:34Z",
   "languages_format": 44,
-  "entries": 155249,
-  "output_sha256": "5A3B2372E32A3E59AEB8342AC3A28CDB0A9282E0BAB7EEEA3E2930C2F147FA67",
+  "entries": 160289,
+  "output_sha256": "DBB19C9C22D512458A77D9958B6901B487E2FB91B817BD8584CF54398230E509",
   "files": [
     {
       "path": "/H.Cache.bin",
       "token": "---------------------w",
-      "etag": "\"9aa18db0ab332e1f70a160d26194d0ac\"",
+      "etag": "\"b3a3e3ce3a96b7910bae67e71a91e923\"",
       "http_bytes": 275,
-      "http_sha256": "AACA0827B777F501036AE9D10AEFB832AA1AA3808DC6711B379B79E6E20803C2",
+      "http_sha256": "9594473058E028E1D4FE9CE644AD9F4B18A9247A66AEE725569CAA30E6315BFE",
       "decoded_bytes": 299,
-      "decoded_sha256": "D69E194D1D1682EEE88682EED85EE5565D40C7A8F7A90CC51569D2D7BB08274D"
+      "decoded_sha256": "768F97068519F6FEDFD707802C292CE99402CF592D0C1D986D46D8DE29AEDBDB"
     },
     {
       "path": "/B.Cache.Windows_zh.bin",
-      "token": "TtaltnD7MjkzMBBIRj2Yuw",
-      "etag": "\"be1966d1614fa9db523cc2461445aa1b\"",
-      "http_bytes": 733501,
-      "http_sha256": "AEC6092BE9F3EAD7F8516BEE669BBF9B81F733E7AAA90C45824191AFADCBFCB5",
-      "decoded_bytes": 3004358,
-      "decoded_sha256": "14435568097E78DE6131E0F24D2041249FDB91D759A0E809510FF359D82D3816"
+      "token": "BW9Cu7qE+NrOBSMYHLSsrg",
+      "etag": "\"993cf936cbf3477fbd33847b8b74a784\"",
+      "http_bytes": 733547,
+      "http_sha256": "E3AA04B142B3B8731B812562678E9FFE5991C33E000324AC0B6E68514E1B37BD",
+      "decoded_bytes": 3004505,
+      "decoded_sha256": "2CE112A1CA4F0DB5F47FE00FF585AB2E9D8591FF06D2670F8E12C89061784657"
     },
     {
       "path": "/Languages.bin",
-      "token": "QInhCsIdk7rhibsaEt984w",
-      "etag": "\"a60a3605ed6738d01afd81820bdc4cc8\"",
-      "http_bytes": 5573301,
-      "http_sha256": "FCF62C7848F52D2FC4116F6EA068058877B69D6142C002864449C052D39591A9",
-      "decoded_bytes": 10938274,
-      "decoded_sha256": "60E58E1A74115061D04A70559D24D54925E4C2A75224616EE77DC086B3C96234"
+      "token": "17BexabTS7KuB7resq8GpQ",
+      "etag": "\"3465f195349e6e17f27e9bc8a240de56\"",
+      "http_bytes": 5806385,
+      "http_sha256": "0F9FFE811A0156BDE9E533F5EA25A891E2664802F75C7115A572363737AC1DA0",
+      "decoded_bytes": 11343816,
+      "decoded_sha256": "1D591CA1618664DDC9B37DCB94872E8E98B585C0797755053AD7C19FE93F2189"
     }
   ]
 }
